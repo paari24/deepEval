@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(venv\\\\Scripts\\\\python.exe -c \"import deepeval.metrics; print\\([x for x in dir\\(deepeval.metrics\\) if 'elev' in x.lower\\(\\) or 'answer' in x.lower\\(\\) or 'relev' in x.lower\\(\\)]\\)\")",
+      "PowerShell(& \"E:\\\\deepEval\\\\venv\\\\Scripts\\\\python.exe\" -c \"import deepeval.metrics; print\\([x for x in dir\\(deepeval.metrics\\) if 'answer' in x.lower\\(\\) or 'relev' in x.lower\\(\\)]\\)\")",
+      "PowerShell(& \"E:\\\\deepEval\\\\venv\\\\Scripts\\\\python.exe\" -c \"import deepeval.models; print\\([x for x in dir\\(deepeval.models\\) if 'claude' in x.lower\\(\\) or 'anthropic' in x.lower\\(\\)]\\)\")",
+      "Bash(python -c \"import json; nb = json.load\\(open\\('e:/deepEval/basics/deepEvalbasics.ipynb'\\)\\); [print\\(i, c['source']\\) for i, c in enumerate\\(nb['cells']\\) if 'login' in str\\(c.get\\('source',''\\)\\)]\")",
+      "Bash(git rm *)",
+      "Bash(git add *)"
+    ]
+  }
+}
